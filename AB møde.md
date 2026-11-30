@@ -102,5 +102,11 @@
 
 **Definer kernen**
 
-**
+**Mikkel nævnte at han nemt kan hjælpe os med at komme ud til skoler uden for "Byerne".**
+
+**Vi kan bruge AB til at række ud. Mangler vi skoler, så kan vi bruge AB til at række ud**
+
+
+
+
 
