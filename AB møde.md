@@ -33,4 +33,8 @@
 	- Sabrina oplevet at mente ikke sætter dagsordenen.
 - Evt ikke en til en mentor ordning, måske mixe og matche tværfagligt. 
 - Få folk til at mødes og møde diverse mentore og mente. 
-- Der skal gives værdi
+- Der skal gives værdi til mentorerne
+- I stedet for at mentor mødes, direkte med mente, så også lave sparingsmøder med de andre mentor og mente.
+**Overgang fra medlem til mentor** 
+- En evt overgang fra medlem til mentor. 
+- 
