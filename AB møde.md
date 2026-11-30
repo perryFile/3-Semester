@@ -90,7 +90,10 @@
 - Tænk over hvor i høj grad vi tager ud hvor folk selv tilmelder sig, eller hvor folk bliver tvunget. 
 - Tænk strategi i forhold til hvor vi lægger energi. Hvad vil vi gerne opnå?
 - Det koster mere af os per oplæg, projekt Svendborg. 
-- I starten 
+- Hold fast i kernen, hvad er det for en værdi vi har? Autentisk, være ung, være dygtig.
+- Kør med de gode kontakter vi får hen af vejen!
+- Vi har en helt særlig rolle i at ramme dem som ikke tænker at forskning er det fedeste(Projekt Svendborg) 
+- Få nogle minoritetsfolk ind. Nogle som kender forhol
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
 
