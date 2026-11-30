@@ -62,12 +62,15 @@
 - Start med at fortæl om det vi har opnået, og efterfølgende snakke om hjertesager, feks projekt Svendborg.
 - Vi er på lystavlen hos novo nordisk funding.
 
+**Møde med Thomas**
 - Thomas er dejlig uformel. Thomas vil gerne finde noget spændende som bliver godkendt ved bestyrelsen. Thomas er med på en åben snak. Man får typisk "Lektier" for efter mødet.
 - Fortæl om alle de mål som vi har opnået. 
 - Havde nogle billeder klar. 
 - Udviklingsbevilling.
 - Tænk nu ikke alt for strategisk. Være forberedt, men prøv ikke at være noget i ikke er. 
+- Have snakket sammen i bestyrelsen i forhold til hvad vi drømmer om.
+- Mere "Ligeværdig" samtale end vi tror. Han har også brug for os.
+- Lov ikke mere end vi 
 - 
-
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
