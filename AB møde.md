@@ -59,4 +59,8 @@
 ## Novo nordisk funding
 - Formidlingsaktiviteter (Opnået)
 - Workshop (Opnået - Næsten)
-- 
+- Start med at fortæl om det vi har opnået, og efterfølgende snakke om hjertesager, feks projekt Svendborg.
+- G
+
+
+**Prøv nogle ting af, byg det ikke for firkantet op**
