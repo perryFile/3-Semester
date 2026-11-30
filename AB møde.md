@@ -48,6 +48,8 @@
 - Naturvidenskabsfestival
 - Unge forskere (Astra)
 - Science Comes to Aarhus
+	- 4 korte oplæg
 - Coconf
+	- God feedback på panel.
 - Øvrige
 - 
