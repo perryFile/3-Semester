@@ -60,7 +60,10 @@
 - Formidlingsaktiviteter (Opnået)
 - Workshop (Opnået - Næsten)
 - Start med at fortæl om det vi har opnået, og efterfølgende snakke om hjertesager, feks projekt Svendborg.
-- G
+- Vi er på lystavlen hos novo nordisk funding.
+
+- Thomas er dejlig uformel. Thomas vil gerne finde noget spændende som bliver godkendt ved bestyrelsen. Thomas er med på en åben snak. Man får typisk "Lektier" for efter mødet.
+- 
 
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
