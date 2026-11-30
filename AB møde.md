@@ -80,4 +80,8 @@
 - Det er umuligt.
 - Ikke nok timer til at lønne.
 
+## Intern arbejde løn
+- I hvert til fald halvdelen af det skal være interresse timer. 
+- 
+
 **Prøv nogle ting af, byg det ikke for firkantet op**
