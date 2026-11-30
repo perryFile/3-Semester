@@ -1,5 +1,4 @@
 
-
 **Velkomst** 
 - Theodor gennemgår hvad der er blevet lavet siden sidst. 
 - Lynrunde.
@@ -102,7 +101,8 @@
 - Mindre minut gradueret. 
 - Pas på man ikke laver super kompliceret systemer fordi der er et par få der ikke kan finde ud af det.
 - Transport penge, god ide!?
-- Feks lave 4 rat
+- Feks lave 4 rater. Og ellers så kan man skrive til bestyrelsen.
+- Ide: bestyrelsen vuderer ekstra ordinære sager en gang om måneden.
 
 ## Key takes
 
@@ -119,4 +119,3 @@
 **Lav en fælles snak. Så alle medlemmerne får en stemme**
 
 **Løbende udskiftning i bestyrelsen**
-
