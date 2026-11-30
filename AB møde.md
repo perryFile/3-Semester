@@ -88,6 +88,9 @@
 
 ## Hvor skal ressourcerne gå hen?
 - Tænk over hvor i høj grad vi tager ud hvor folk selv tilmelder sig, eller hvor folk bliver tvunget. 
-- Tænk strategi i 
+- Tænk strategi i forhold til hvor vi lægger energi. Hvad vil vi gerne opnå?
+- Det koster mere af os per oplæg, projekt Svendborg. 
+- I starten 
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
+
