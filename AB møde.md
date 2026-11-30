@@ -109,3 +109,6 @@
 **Hvilken forskel gør vi?**
 
 **Lav en fælles snak. Så alle medlemmerne får en stemme**
+
+**Løbende udskiftning i bestyrelsen**
+
