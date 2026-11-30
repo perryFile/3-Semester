@@ -70,7 +70,10 @@
 - Tænk nu ikke alt for strategisk. Være forberedt, men prøv ikke at være noget i ikke er. 
 - Have snakket sammen i bestyrelsen i forhold til hvad vi drømmer om.
 - Mere "Ligeværdig" samtale end vi tror. Han har også brug for os.
-- Lov ikke mere end vi 
+- Lov ikke mere end vi kan holde! Det er fristende, men PAS PÅ! 
+- Er der nogle af Novos ideer, som overlapper med nogle af vores ideer?
+- Hvorfor nye ideer? Hvorfor ikke bare fortsætte af det samme spor?
 - 
+
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
