@@ -52,4 +52,11 @@
 - Coconf
 	- God feedback på panel.
 - Øvrige
+	- Projekt Svendborg
+	- Evt åbne op for flere samarbejder 
+	- Kan søge mere funding til sådan projekter
+
+## Novo nordisk funding
+- Formidlingsaktiviteter (Opnået)
+- Workshop (Opnået - Næsten)
 - 
