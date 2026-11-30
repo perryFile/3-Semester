@@ -1,8 +1,9 @@
 
-1. Velkomst 
+ **Velkomst** 
 - Theodor gennemgår hvad der er blevet lavet siden sidst. 
 - Lynrunde.
 - Danmark naturfagslærerforning | samarbejde
 - Unge forskere | samarbejde
+- Mangel på en enkelt workshop...
+- Generalforsamling
 
-1. 
