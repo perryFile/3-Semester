@@ -6,4 +6,5 @@
 - Unge forskere | samarbejde
 - Mangel på en enkelt workshop...
 - Generalforsamling
-
+- Forskningsformidling pilotkonference.
+- Flyttet kommunikation til slack
