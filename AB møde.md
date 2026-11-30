@@ -86,5 +86,8 @@
 - Afsæt et beløb til personerne, i stedet for at time tælle. 
 - Hvor mange timer en post svarer til. 
 
+## Hvor skal ressourcerne gå hen?
+- Tænk over hvor i høj grad vi tager ud hvor folk selv tilmelder sig, eller hvor folk bliver tvunget. 
+- Tænk strategi i 
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
