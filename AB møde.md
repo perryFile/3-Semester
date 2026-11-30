@@ -93,7 +93,14 @@
 - Hold fast i kernen, hvad er det for en værdi vi har? Autentisk, være ung, være dygtig.
 - Kør med de gode kontakter vi får hen af vejen!
 - Vi har en helt særlig rolle i at ramme dem som ikke tænker at forskning er det fedeste(Projekt Svendborg) 
-- Få nogle minoritetsfolk ind. Nogle som kender forhol
+- Få nogle minoritetsfolk ind. 
+- Kom væk fra byerne!
+
+## Key takes
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
+
+**Definer kernen**
+
+**
 
