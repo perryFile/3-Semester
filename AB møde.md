@@ -96,6 +96,10 @@
 - Få nogle minoritetsfolk ind. 
 - Kom væk fra byerne!
 
+
+## Honoraringer 
+- 
+
 ## Key takes
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
