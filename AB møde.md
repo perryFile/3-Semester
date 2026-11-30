@@ -98,7 +98,8 @@
 
 
 ## Honoraringer 
-- 
+- Man skal honorares for oplæg, men der må være en enkler struktur?
+- Mindre minut gradueret. 
 
 ## Key takes
 
