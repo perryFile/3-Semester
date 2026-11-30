@@ -35,6 +35,19 @@
 - Få folk til at mødes og møde diverse mentore og mente. 
 - Der skal gives værdi til mentorerne
 - I stedet for at mentor mødes, direkte med mente, så også lave sparingsmøder med de andre mentor og mente.
+- Udskiftning af mentor, årsskifte. 
+- Det skal holdes i gang! 
+
+
 **Overgang fra medlem til mentor** 
 - En evt overgang fra medlem til mentor. 
+- Fin opbakning?
+
+## Samarbejder
+- Bloom school 
+- Naturvidenskabsfestival
+- Unge forskere (Astra)
+- Science Comes to Aarhus
+- Coconf
+- Øvrige
 - 
