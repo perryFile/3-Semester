@@ -82,6 +82,9 @@
 
 ## Intern arbejde løn
 - I hvert til fald halvdelen af det skal være interresse timer. 
-- 
+- Løn er passende.
+- Afsæt et beløb til personerne, i stedet for at time tælle. 
+- Hvor mange timer en post svarer til. 
+
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
