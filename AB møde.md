@@ -100,7 +100,9 @@
 ## Honoraringer 
 - Man skal honorares for oplæg, men der må være en enkler struktur?
 - Mindre minut gradueret. 
-- 
+- Pas på man ikke laver super kompliceret systemer fordi der er et par få der ikke kan finde ud af det.
+- Transport penge, god ide!?
+- Feks lave 4 rat
 
 ## Key takes
 
