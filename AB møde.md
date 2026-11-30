@@ -28,4 +28,9 @@
 - Træk fat i folk som ikke har en Phd grad. Folk der er gode til formidling.
 - Det er vigtigt at der er nogle konkrete retningslinjer.
 	- Det er mente som er den styrende og sætter dagsordenen. 
-	- Det holder 
+	- Det holder ikke særligt længe, folk bliver hurtigt afklaret.
+- Det er mente som skal drive det!
+	- Sabrina oplevet at mente ikke sætter dagsordenen.
+- Evt ikke en til en mentor ordning, måske mixe og matche tværfagligt. 
+- Få folk til at mødes og møde diverse mentore og mente. 
+- Der skal gives værdi
