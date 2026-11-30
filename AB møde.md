@@ -8,3 +8,7 @@
 - Generalforsamling
 - Forskningsformidling pilotkonference.
 - Flyttet kommunikation til slack
+
+# Tværfaglighed 
+- Plakater til fredagsbar
+- 
