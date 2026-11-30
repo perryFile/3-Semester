@@ -11,4 +11,8 @@
 
 # Tværfaglighed 
 - Plakater til fredagsbar
-- 
+- Avis? 
+- Artikler 
+- Give eksempler på formidling der lykkedes. Humaniore. For at skaffe flere medlemmer i den kategori. 
+
+# A
