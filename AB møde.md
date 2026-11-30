@@ -73,7 +73,11 @@
 - Lov ikke mere end vi kan holde! Det er fristende, men PAS PÅ! 
 - Er der nogle af Novos ideer, som overlapper med nogle af vores ideer?
 - Hvorfor nye ideer? Hvorfor ikke bare fortsætte af det samme spor?
-- 
+- Sætte os ned og fortæl hvad vores formål er 
 
+## Adminestrativ medarbejder
+- Dårlig ide.
+- Det er umuligt.
+- Ikke nok timer til at lønne.
 
 **Prøv nogle ting af, byg det ikke for firkantet op**
