@@ -106,7 +106,6 @@
 
 **Vi kan bruge AB til at række ud. Mangler vi skoler, så kan vi bruge AB til at række ud**
 
+**Hvilken forskel gør vi?**
 
-
-
-
+**Lav en fælles snak. Så alle medlemmerne får en stemme**
