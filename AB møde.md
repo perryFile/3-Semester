@@ -25,4 +25,7 @@
 	- Formidlingsakadamiet? 
 	- Træk i Patrick Munk
 - Få folk til at se det som networking og sparring 
-- 
+- Træk fat i folk som ikke har en Phd grad. Folk der er gode til formidling.
+- Det er vigtigt at der er nogle konkrete retningslinjer.
+	- Det er mente som er den styrende og sætter dagsordenen. 
+	- Det holder 
