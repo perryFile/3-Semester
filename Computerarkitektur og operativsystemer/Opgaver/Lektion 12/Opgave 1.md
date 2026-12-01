@@ -11,4 +11,6 @@ b.
 Når der er blevet loadet nye pages ind vil page fault rate falde.
 
 c. 
-Hvis det nye working er for stor i størrelsen, vil der skulle blive hentet nye pages ind fra ekstern
+Hvis det nye working er for stor i størrelsen, vil der skulle blive hentet nye pages ind fra ekstern lagring(ssd) hvilket vil give stor delay. Man kunne hertil bruge nogle af de algoritmer som er gået gennem i undervisning. FIFO, Optimal osv.
+![[Pasted image 20261201144957.png]]
+
