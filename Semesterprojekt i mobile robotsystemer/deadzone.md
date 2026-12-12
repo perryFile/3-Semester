@@ -6,4 +6,4 @@
 ![[Pasted image 20261210195628.png]]
 
 
-Hvis der feks amplituden for 852hz er 0, men støj fra motore er der, kan vi måske se en anden tone.
+Hvis der feks amplituden for 852hz er 0, men støj fra motore er ved 1
