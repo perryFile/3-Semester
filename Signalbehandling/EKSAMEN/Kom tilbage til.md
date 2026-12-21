@@ -1,1 +1,1 @@
-Invers z transformation med zhouqi metode
+Invers z transformation  med partiel brøk opslitning. 
