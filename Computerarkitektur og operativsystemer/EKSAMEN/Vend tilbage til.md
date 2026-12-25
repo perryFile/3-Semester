@@ -17,3 +17,7 @@ Horizontal vs vertical decoder
 
 ------------------------------------
 
+ATmega128L – Ekstern Hukommelse
+
+------------------- 
+
