@@ -1,5 +1,5 @@
 
-
+--------------
 Boolsk algebra 
 ## Bolsk ligning 
 
@@ -8,5 +8,12 @@ Når man opstiller en bolsk ligning fra en sanhedstabel, kigger man kun på hvor
 
 ![[Pasted image 20261224132451.png|410]]
 
-
+---------
 Horizontal vs vertical decoder
+
+-------------
+
+![[Pasted image 20261225140557.png]]
+
+------------------------------------
+
