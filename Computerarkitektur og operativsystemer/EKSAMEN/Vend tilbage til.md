@@ -21,3 +21,6 @@ ATmega128L – Ekstern Hukommelse
 
 ------------------- 
 
+![[Pasted image 20261226175527.png]]
+
+------------------
