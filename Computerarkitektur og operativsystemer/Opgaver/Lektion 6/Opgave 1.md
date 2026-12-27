@@ -59,3 +59,16 @@ MIC 3 = 10 cycles
 | 8   |                    |                   | goto(MBR1)                 |
 
 Her vil MIC 3 kunne gøre det på 8 cycles vs MIC 2 der vil bruge 9 cycles
+
+
+|     | iload1             | iload2            | iload3                     | Hukommelse   |
+| --- | ------------------ | ----------------- | -------------------------- | ------------ |
+| cy  | MAR = LV+MBR1U; rd | MAR = SP = SP + 1 | TOS = MDR; wr; goto (MBR1) |              |
+| 1   | A = LV; B = MBR1U  |                   |                            |              |
+| 2   | C = A+B            | B = SP            |                            |              |
+| 3   | MAR = C; rd        | C = B+1           | Stall                      |              |
+| 4   |                    | MAR = SP = C      | Stall                      | MDR = Memory |
+| 5   |                    |                   | B = MDR                    |              |
+| 6   |                    |                   | C = B                      |              |
+| 7   |                    |                   | TOS = C; wr                |              |
+| 8   |                    |                   | goto(MBR1)                 | Memory = MDR |
