@@ -38,3 +38,6 @@ Få styr på de vigtigste:
 
 
 ---------------
+![[Pasted image 20261228120321.png]]
+
+--------------
