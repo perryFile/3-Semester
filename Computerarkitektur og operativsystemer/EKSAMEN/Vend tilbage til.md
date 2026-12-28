@@ -41,3 +41,7 @@ Få styr på de vigtigste:
 ![[Pasted image 20261228120321.png]]
 
 --------------
+![[Pasted image 20261228140127.png]]
+
+
+----------
