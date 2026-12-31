@@ -9,3 +9,7 @@
 Vend tilbage til alle formler med hastighed for stød.
 
 -----------
+Gennemgå to eksempler med elevationskræft
+Slides 6 
+
+------------
