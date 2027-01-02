@@ -93,7 +93,7 @@ Dermed bliver vores højpasfilter:
 Vi skal starte med at prewrap som gøres sådan: 
 ![[Pasted image 20270102170651.png]]
 
-$\Omega=\frac{2}{T}\tan\left( \frac{\omega}{2} T\right) \approx 6498$
+$\Omega=\frac{2}{T}\tan\left( \frac{\omega}{2} T\right) \approx 7265$
 
 
 Først starter vi med at denormalizere vores højpasfilter. Det gør vi ved at indsætte $s = \frac{s}{\Omega}$
