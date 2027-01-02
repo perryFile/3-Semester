@@ -47,3 +47,19 @@ Hamming
 
 **|11|**
 ![[Pasted image 20270102151305.png]]
+For at beregne DFT anvendes følgende formel
+![[Pasted image 20270102151507.png|297]]
+Hvor m går fra 1 til 2, og n går fra 0 til . N er 4
+
+Dermed får vi følgende DFT:
+![[Pasted image 20270102152033.png]]
+
+**|12|**
+
+![[Pasted image 20270102152139.png]]
+**|a|**
+Vi z transformerer differensligningen
+![[Pasted image 20270102152311.png]]
+Vi ved en overføringsfunktion har følgende struktur: 
+![[Pasted image 20270102152358.png|122]]
+Dermed får vi overføringsfunktionen ved at forlænge med $z²$
