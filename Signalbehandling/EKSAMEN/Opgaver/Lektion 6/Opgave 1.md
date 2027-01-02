@@ -26,3 +26,12 @@ Rs = 50;    % Minimal stopbåndsdæmpning [dB]
 
 Vi kan starte med at definere vores standart normaliseret lavpas filter: ![[Pasted image 20270102113238.png]]
 Ved at kigge i tabel 8.3 i bogen kan vi få filteret
+![[Pasted image 20270102113446.png]]
+Vi kan så indsætte $\frac{1}{s}$ på s plads. 
+Dermed får vi: 
+![[Pasted image 20270102113958.png]]
+For at denormalize indsætte vi $\frac{s}{\omega_{a}}$ i overstående, hvor $\omega _a = 6000$ 
+Dermed får vi: 
+![[Pasted image 20270102114216.png]]
+|4| 
+Vi tegner et bodeplot i matlab
