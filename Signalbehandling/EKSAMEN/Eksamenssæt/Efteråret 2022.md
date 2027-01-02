@@ -24,7 +24,7 @@ fs = 10 Hz
 
 **|6|**
 ![[Pasted image 20270102151350.png]]
-![[Pasted image 20270102150715.png|231]]
+![[Pasted image 20270102202620.png|291]]
 
 **|7|**
 ![[Pasted image 20270102151356.png]]
@@ -38,11 +38,12 @@ P2 = -0.9
 
 **|8|**
 ![[Pasted image 20270102151404.png]]
-0.75
+1/(0.5*1.5) = 1.33 
 
 **|9|**
 ![[Pasted image 20270102165523.png]]
-Svar: 1
+Svar:
+![[Pasted image 20270102202839.png|327]]
 
 **|10|**
 ![[Pasted image 20270102151413.png]]
@@ -67,7 +68,7 @@ Vi z transformerer differensligningen
 Vi ved en overføringsfunktion har følgende struktur: 
 ![[Pasted image 20270102152358.png|122]]
 Dermed får vi overføringsfunktionen ved at forlænge med $z²$
-![[Pasted image 20270102152509.png|406]]
+![[Pasted image 20270102203015.png|363]]
 
 **|b|**
 
