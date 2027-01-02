@@ -70,5 +70,6 @@ Dermed får vi overføringsfunktionen ved at forlænge med $z²$
 ![[Pasted image 20270102152854.png|394]]
 
 
+**|13|**
 ![[Pasted image 20270102152914.png|700]]
-Vi starter med at lave
+Vi starter med at lave partielbrøk opsplitning
