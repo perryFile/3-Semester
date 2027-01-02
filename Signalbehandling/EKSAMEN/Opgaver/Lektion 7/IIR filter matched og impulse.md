@@ -3,10 +3,13 @@
 
 **|1|**
 Vi starter med at denormalizere. Det gøres ved at indsætte $s = \frac{s}{f_{a}}$
-Dermed får vi H(s) til at være 
+Dermed får vi det ene produkt af H(s) til at være
+![[Pasted image 20270102144330.png]]
+Og det andet til at være
+![[Pasted image 20270102144339.png]]
 
+Nu kan vi  finde polerne for 2 ordens systemet. 
 
-Først starter vi med at finde polerne for 2 ordens systemet. 
 De er komplekse og er 
 $p_{1} = -0.5+0.866i$
 $p_{2} = -0.5-0.866i$
