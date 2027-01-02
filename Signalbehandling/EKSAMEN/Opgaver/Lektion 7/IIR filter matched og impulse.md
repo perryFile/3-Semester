@@ -2,5 +2,16 @@
 ![[Pasted image 20270102133545.png]]
 
 **|1|**
-Vi starter med at udskifte at benytte $z = e^{sT}$ 
-Vi får sat H(s) på overstående form: 
+Først starter vi med at finde polerne for 2 ordens systemet. 
+De er komplekse og er 
+$p_{1} = -0.5+0.866i$
+$p_{2} = -0.5-0.866i$
+Nu har vi: 
+![[Pasted image 20270102140808.png]]
+Vi kan  nu benytte at $z = e^{sT}$ 
+Vi får sat H(s) på overstående form. 
+
+![[Pasted image 20270102141041.png]]
+
+Vi beregner $T = \frac{1}{8000}$
+Vi 
