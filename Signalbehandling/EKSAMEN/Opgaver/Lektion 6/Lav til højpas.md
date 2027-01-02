@@ -46,3 +46,40 @@ bode(hp,options)
 
 |5|
 For at simulere signalet 
+```matlab
+t = 0:0.00001:0.05;
+i1 = sin(500*t);
+i2 = sin(1200*t);
+i3 = sin(6000*t);
+i4 = sin(10000*t);
+y1 = lsim(hp,i1,t);
+y2 = lsim(hp,i2,t);
+y3 = lsim(hp,i3,t);
+y4 = lsim(hp,i4,t);
+
+figure();
+plot(t,y1);
+
+figure();
+plot(t,y2);
+
+figure();
+plot(t,y3)
+
+figure();
+plot(t,y4)
+```
+500 rad/s
+![[Pasted image 20270102115641.png]]
+
+1200 rad/s
+![[Pasted image 20270102115653.png]]
+
+6000 rad/s
+![[Pasted image 20270102115700.png]]
+
+10000 rad/s
+
+![[Pasted image 20270102115711.png]]
+
+Hvis vi skulle teste et indgangssignal i hånden uden matlab, havde vi fundet en difference ligning og indsat input til forskellige tider.
