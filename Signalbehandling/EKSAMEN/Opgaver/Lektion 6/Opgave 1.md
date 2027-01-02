@@ -34,4 +34,15 @@ For at denormalize indsætte vi $\frac{s}{\omega_{a}}$ i overstående, hvor $\om
 Dermed får vi: 
 ![[Pasted image 20270102114216.png]]
 |4| 
-Vi tegner et bodeplot i matlab
+Vi tegner et bodeplot i matlab:
+```matlab
+figure();
+options = bodeoptions;
+bode(hp,options)
+```
+
+
+![[Pasted image 20270102114819.png]]
+
+|5|
+For at simulere signalet 
