@@ -2,6 +2,8 @@
 ![[Pasted image 20270102133545.png]]
 
 **|1|**
+Vi starter med at denormalizere. Det gøres ved at indsætte $s = \frac{s}{f_{a}}$
+
 Først starter vi med at finde polerne for 2 ordens systemet. 
 De er komplekse og er 
 $p_{1} = -0.5+0.866i$
@@ -13,5 +15,7 @@ Vi får sat H(s) på overstående form.
 
 ![[Pasted image 20270102141041.png]]
 
-Vi beregner $T = \frac{1}{8000}$
-Vi 
+Vi beregner $T = \frac{1}{8000} = 0.000125$
+![[Pasted image 20270102141552.png]]
+Nu skal vi denormalisere det.
+Det kan gøre ved at 
