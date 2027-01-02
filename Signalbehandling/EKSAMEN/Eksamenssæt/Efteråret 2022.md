@@ -94,4 +94,14 @@ Dermed får vi:
 ![[Pasted image 20270102162331.png|496]]
 
 
-**||**
+**|15|**
+
+![[Pasted image 20270102162537.png]]
+Vi ved: 
+![[Pasted image 20270102162751.png|696]]
+![[Pasted image 20270102162741.png]]
+
+Filterets længde er 5 samples så L = 5, M er 2, da $M = \frac{L-1}{2}$.
+Vi starter med at regne $C_{0}$
+$C_{0} = 1-2T(fa_{2}-fa_{1}) =0.8$
+Så kan vi beregne $C_{m}$
