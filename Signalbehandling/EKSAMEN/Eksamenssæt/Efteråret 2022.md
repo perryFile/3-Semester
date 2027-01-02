@@ -90,12 +90,18 @@ Dermed bliver vores højpasfilter:
 ![[Pasted image 20270102161418.png|222]]
 
 **|b|**
-Først starter vi med at denormalizere vores højpasfilter. Det gør vi ved at indsætte $s = \frac{s}{\omega_{a}}$
-hvor $\omega_{a}$ er vores vinkel cutoff frekvens i $rad/s$ . Dermed får vi:
-![[Pasted image 20270102161808.png|306]]
-For at indsætte $s=\frac{2}{T}\cdot  \frac{1-z^{-1}}{1+z^{-1}}$ går vi fra analogt til diskret.
+Vi skal starte med at prewrap som gøres sådan: 
+![[Pasted image 20270102170651.png]]
+
+$\Omega=\frac{2}{T}\tan\left( \frac{\omega}{2} T\right) \approx 6498$
+
+
+Først starter vi med at denormalizere vores højpasfilter. Det gør vi ved at indsætte $s = \frac{s}{\Omega}$
 Dermed får vi:
-![[Pasted image 20270102162331.png|496]]
+![[Pasted image 20270102170922.png|339]]
+Ved at indsætte $s=\frac{2}{T}\cdot  \frac{1-z^{-1}}{1+z^{-1}}$ går vi fra analogt til diskret.
+Dermed får vi:
+![[Pasted image 20270102170945.png]]
 
 
 **|15|**
