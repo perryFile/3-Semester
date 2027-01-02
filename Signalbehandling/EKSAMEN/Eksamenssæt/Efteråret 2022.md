@@ -105,3 +105,12 @@ Filterets længde er 5 samples så L = 5, M er 2, da $M = \frac{L-1}{2}$.
 Vi starter med at regne $C_{0}$
 $C_{0} = 1-2T(fa_{2}-fa_{1}) =0.8$
 Så kan vi beregne $C_{m}$
+For: 
+$C_{1} = 1/(1*pi)*(sin(1*pi)+sin(2*pi*1*T*fa_{1})-sin(2*pi*1*T*fa_{2})) = -0.1156$
+$C_{2} = 1/(2*pi)*(sin(2*pi)+sin(2*pi*2*T*fa_{1})-sin(2*pi*2*T*fa_{2})) = 0.0578$
+Vi ved også 
+$C_{-1} = -0.1156$
+$C_{-2} = 0.0578$
+Dermed er vores $a_{i}$ koefficenter
+$a_{i} = [0.0578,-0.1156,0.8,-0.1156,0.0578]$
+0.0578
