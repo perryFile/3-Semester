@@ -1,5 +1,8 @@
 
 **|1|** 
+![[Pasted image 20270102165247.png]]
+2: Chebyshev lavpasfilter
+
 
 **|2|**
 ![[Pasted image 20270102151319.png]]
@@ -38,6 +41,9 @@ P2 = -0.9
 0.75
 
 **|9|**
+![[Pasted image 20270102165523.png]]
+
+
 
 **|10|**
 ![[Pasted image 20270102151413.png]]
