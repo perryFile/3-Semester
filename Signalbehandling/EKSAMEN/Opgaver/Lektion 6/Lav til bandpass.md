@@ -9,8 +9,8 @@ $\omega _a = 250\cdot 2\pi \approx 1570 \frac{rad}{s}$
 $\omega _s = 1000\cdot 2\pi \approx 6283 \frac{rad}{s}$
 $\omega _c = 1000\cdot 2\pi \approx 6283 \frac{rad}{s}$
 Vi normalisere og får derfor nu: 
-$W_{a} = \frac{\omega_{a}}{\omega_{c}} = 0.25 \frac{rad}{s}$
-$W_{s} =  \frac{\omega_{s}}{\omega_{c}} = 1 \frac{rad}{s}$
+$W_{a} = \frac{\omega_{a}}{\omega_{c}} = 0.25$
+$W_{s} =  \frac{\omega_{s}}{\omega_{c}} = 1$
 $F = \frac{W_{s}}{W_{a}} = 4$
 
 **|2|**
@@ -61,6 +61,7 @@ omega_c = fc*pi*2
 
 hp = tf(bt, at)
 ```
+
 
 **|4|**
 ```matlab
