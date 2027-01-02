@@ -63,3 +63,12 @@ Vi z transformerer differensligningen
 Vi ved en overføringsfunktion har følgende struktur: 
 ![[Pasted image 20270102152358.png|122]]
 Dermed får vi overføringsfunktionen ved at forlænge med $z²$
+![[Pasted image 20270102152509.png|406]]
+
+**|b|**
+
+![[Pasted image 20270102152854.png|394]]
+
+
+![[Pasted image 20270102152914.png|700]]
+Vi starter med at lave
