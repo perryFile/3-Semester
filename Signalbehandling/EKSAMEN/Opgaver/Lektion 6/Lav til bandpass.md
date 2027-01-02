@@ -30,4 +30,14 @@ Opstillet i matlab:
 lp = tf(num,den)
 ```
 
-Nu tager vi og indsætter: 
+Nu tager vi og udskifter s med $\frac{1}{W_{a}}\left( s+\frac{1}{s} \right)$ 
+Dermed får vi følgende normaliseret bandpass filter:
+![[Pasted image 20270102123800.png]]
+
+Vi kan nu denormalize ved at indsætte $s = \frac{s}{\omega _{c}}$ Hvor $\omega_{c}$ er den ikke normaliserede cutoff.
+Altså $\omega _c \approx 6283 \frac{rad}{s}$
+Dermed fåes: 
+![[Pasted image 20270102124056.png]]
+
+
+**|4|**
