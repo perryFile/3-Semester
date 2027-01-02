@@ -3,6 +3,8 @@
 
 **|1|**
 Vi starter med at denormalizere. Det gøres ved at indsætte $s = \frac{s}{f_{a}}$
+Dermed får vi H(s) til at være 
+
 
 Først starter vi med at finde polerne for 2 ordens systemet. 
 De er komplekse og er 
