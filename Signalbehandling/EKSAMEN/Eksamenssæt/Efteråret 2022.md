@@ -73,28 +73,17 @@ Dermed får vi overføringsfunktionen ved at forlænge med $z²$
 **|13|**
 ![[Pasted image 20270102152914.png|700]]
 
+![[Pasted image 20270102160902.png|365]]
 
 
+**|14|**
 
+![[Pasted image 20270102160837.png]]
 
+**|a|**
+For at transformere bessel lavpasfilteret skal vi indsætte $s = \frac{1}{s}$
+Dermed bliver vores højpasfilter: 
+![[Pasted image 20270102161418.png|222]]
 
-
-
-
-
-
-
-
-
-
-Vi starter med at lave partielbrøk opsplitning
-![[Pasted image 20270102155240.png]]
-
-A findes til -1.25 og B til 6.25
-![[Pasted image 20270102155307.png]]Vi forlænger nu med $\frac{z}{z}$
-![[Pasted image 20270102155556.png]]
-Forlænger nu den ene brøk med $\frac{5}{5}$
-![[Pasted image 20270102155852.png]]
-
-Kan anvende inverse z transformation og husker tidsforsinkelse.
-
+**|b|**
+Først starter vi med at denormalizere vores højpasfilter 
