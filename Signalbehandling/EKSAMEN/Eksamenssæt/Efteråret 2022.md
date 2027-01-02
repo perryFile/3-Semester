@@ -15,8 +15,8 @@ Nej, da en pol ligger over 1.
 
 **|4|**
 ![[Pasted image 20270102151335.png]]
-1 pol 
-2 zero
+2 pol 
+1 zero
 
 **|5|**
 ![[Pasted image 20270102151343.png]]
@@ -42,8 +42,7 @@ P2 = -0.9
 
 **|9|**
 ![[Pasted image 20270102165523.png]]
-
-
+Svar: 1
 
 **|10|**
 ![[Pasted image 20270102151413.png]]
@@ -56,9 +55,8 @@ Hamming
 For at beregne DFT anvendes følgende formel
 ![[Pasted image 20270102151507.png|297]]
 Hvor m går fra 1 til 2, og n går fra 0 til . N er 4
-
 Dermed får vi følgende DFT:
-![[Pasted image 20270102152033.png]]
+$X = [3-15i, 22]$
 
 **|12|**
 
