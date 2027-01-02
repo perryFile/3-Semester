@@ -7,7 +7,7 @@ Dermed får vi det ene produkt af H(s) til at være
 ![[Pasted image 20270102144539.png]]
 Og det andet til at være
 ![[Pasted image 20270102144547.png]]
-
+s = tf('s')
 Nu kan vi  finde polerne for 2 ordens systemet. 
 ![[Pasted image 20270102144605.png]]
 Vi kan  nu benytte at $z = e^{sT}$ 
