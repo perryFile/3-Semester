@@ -15,8 +15,8 @@ Nej, da en pol ligger over 1.
 
 **|4|**
 ![[Pasted image 20270102151335.png]]
-2 pol 
-1 zero
+3 pol 
+2 zero
 
 **|5|**
 ![[Pasted image 20270102151343.png]]
