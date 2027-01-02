@@ -7,3 +7,7 @@ For at finde stopband frequency for normalized low-pass filter
 5 er dermed vores stopband for vores normalized low-pass filter
 
 |2|
+Vores normaliserede stopbånd frekvens er 5. Filteret skal cutte ved -50dB. 
+![[Pasted image 20270102112251.png]]
+Så dermed bruger vi en orden på 3. 
+
