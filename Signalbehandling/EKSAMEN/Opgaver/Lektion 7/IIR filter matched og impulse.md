@@ -11,6 +11,7 @@ Og det andet til at være
 Nu kan vi  finde polerne for 2 ordens systemet. 
 ![[Pasted image 20270102144605.png]]
 Vi kan  nu benytte at $z = e^{sT}$ 
+Så 
 
 Vi får sat H(s) på overstående form. 
 
